@@ -4,7 +4,9 @@ import pandas as pd
 import streamlit as st
 
 project_root = Path(__file__).resolve().parents[1]
-posts = pd.read_csv(project_root / "data/raw/youtube_api_posts.csv")
+data_dir = project_root / "data/raw"
+posts = pd.read_csv(data_dir / "youtube_api_posts.csv")
+entities = pd.read_csv(data_dir / "entities.csv").set_index("name")
 
 posts["collected_at"] = pd.to_datetime(
     posts["collected_at"], utc=True, errors="raise"
@@ -17,9 +19,26 @@ posts = (
     .reset_index(drop=True)
 )
 
-st.caption("Showing the latest collected counts for each video.")
-
 st.title("Social Media Engagement Dashboard")
+
+st.subheader("Study sample coverage")
+coverage = (
+    posts.groupby(["entity_name", "platform"])
+    .size()
+    .unstack(fill_value=0)
+    .reindex(
+        index=entities.index.union(posts["entity_name"].unique(), sort=False),
+        columns=["YouTube", "Instagram", "X"],
+        fill_value=0,
+    )
+)
+coverage.index.name = "Entity"
+coverage.insert(0, "Type", entities["type"].reindex(coverage.index).fillna("Unclassified"))
+st.dataframe(coverage, use_container_width=True)
+st.caption(
+    "Counts unique posts in the dataset using their latest collected snapshot. "
+    "A zero means no posts were collected for that entity and platform."
+)
 
 brand = st.selectbox("Choose a brand or event", posts["entity_name"].unique())
 filtered = posts[posts["entity_name"] == brand]
@@ -44,7 +63,7 @@ engagement = filtered.groupby("platform")[["likes", "comments"]].sum(min_count=1
 
 st.bar_chart(engagement)
 
-st.subheader("YouTube engagement by brand")
+st.subheader("YouTube engagement by brand or event")
 
 youtube_posts = posts[posts["platform"] == "YouTube"]
 
@@ -57,13 +76,6 @@ st.bar_chart(brand_comparison)
 st.caption(
     "Average likes and comments per collected YouTube post. "
     "Missing values are excluded. This small sample is exploratory."
-)
-
-st.subheader("YouTube sample size by brand")
-st.dataframe(
-    youtube_posts.groupby("entity_name")
-    .size()
-    .rename("Posts collected")
 )
 
 st.subheader("YouTube interactions per 100 views")
