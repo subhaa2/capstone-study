@@ -1,26 +1,270 @@
-entity_name,platform,post_url,published_at,collected_at,views,likes,comments,shares
-Nike,Instagram,https://www.instagram.com/p/DgB1IxoOO14/,2026-11-22T03:26:38+0000,2026-12-02T14:24:27.676840+00:00,,54969,414,
-Nike,Instagram,https://www.instagram.com/reel/Df8Tj7uNwUe/,2026-11-19T23:58:05+0000,2026-12-02T14:24:27.676840+00:00,,540787,2420,
-Nike,Instagram,https://www.instagram.com/p/Df7rLfhmWLN/,2026-11-19T18:00:25+0000,2026-12-02T14:24:27.676840+00:00,,270870,1455,
-Nike,Instagram,https://www.instagram.com/p/Df4ywsum3SV/,2026-11-18T15:08:56+0000,2026-12-02T14:24:27.676840+00:00,,1607594,3707,
-Nike,Instagram,https://www.instagram.com/reel/Df0U_JQP8Y3/,2026-11-16T21:34:00+0000,2026-12-02T14:24:27.676840+00:00,,46632,641,
-Nike,Instagram,https://www.instagram.com/reel/Df0CVKMsp2E/,2026-11-16T18:49:36+0000,2026-12-02T14:24:27.676840+00:00,,187,5,
-Nike,Instagram,https://www.instagram.com/reel/Df0CK7yNXEt/,2026-11-16T18:47:56+0000,2026-12-02T14:24:27.676840+00:00,,4284,59,
-Nike,Instagram,https://www.instagram.com/p/Dfz16cXJVbj/,2026-11-16T17:00:17+0000,2026-12-02T14:24:27.676840+00:00,,53211,424,
-Nike,Instagram,https://www.instagram.com/p/DfzvBbKJaxF/,2026-11-16T16:00:04+0000,2026-12-02T14:24:27.676840+00:00,,115433,348,
-Nike,Instagram,https://www.instagram.com/p/DfznoVTm6dH/,2026-11-16T14:55:28+0000,2026-12-02T14:24:27.676840+00:00,,64508,405,
-Nike,Instagram,https://www.instagram.com/reel/DfpU4xcsnw8/,2026-11-12T15:00:04+0000,2026-12-02T14:24:27.676840+00:00,,92587,477,
-Nike,Instagram,https://www.instagram.com/p/DfkZJHZFu17/,2026-11-10T17:00:16+0000,2026-12-02T14:24:27.676840+00:00,,61581,387,
-Nike,Instagram,https://www.instagram.com/p/DfZ4N5cls24/,2026-11-06T15:00:10+0000,2026-12-02T14:24:27.676840+00:00,,60219,455,
-Nike,Instagram,https://www.instagram.com/p/DfLpjWZm1h0/,2026-11-01T02:22:39+0000,2026-12-02T14:24:27.676840+00:00,,92227,611,
-Nike,Instagram,https://www.instagram.com/reel/DfEAmf9P2yM/,2026-10-29T03:13:48+0000,2026-12-02T14:24:27.676840+00:00,,27716,259,
-Nike,Instagram,https://www.instagram.com/reel/De-XRdaPg2A/,2026-10-26T22:34:25+0000,2026-12-02T14:24:27.676840+00:00,,105126,644,
-Nike,Instagram,https://www.instagram.com/reel/De0HqGihUYv/,2026-10-22T23:04:54+0000,2026-12-02T14:24:27.676840+00:00,,168919,4753,
-Nike,Instagram,https://www.instagram.com/p/DeySgo5Bn_M/,2026-10-22T06:00:29+0000,2026-12-02T14:24:27.676840+00:00,,177417,1113,
-Nike,Instagram,https://www.instagram.com/p/Dek_RAKjMDJ/,2026-10-17T02:02:00+0000,2026-12-02T14:24:27.676840+00:00,,45420,391,
-Nike,Instagram,https://www.instagram.com/p/DeXh9YDSac8/,2026-10-11T20:36:14+0000,2026-12-02T14:24:27.676840+00:00,,49173,589,
-Nike,Instagram,https://www.instagram.com/reel/DePzV26vLFB/,2026-10-08T20:34:27+0000,2026-12-02T14:24:27.676840+00:00,,78849,1793,
-Nike,Instagram,https://www.instagram.com/reel/DeMhd_bxsk-/,2026-10-07T14:00:34+0000,2026-12-02T14:24:27.676840+00:00,,98,4,
-Nike,Instagram,https://www.instagram.com/reel/Dd9Etk7R91I/,2026-10-01T14:00:30+0000,2026-12-02T14:24:27.676840+00:00,,51942,1463,
-Nike,Instagram,https://www.instagram.com/reel/DdrDfTGOhfL/,2026-09-24T14:03:33+0000,2026-12-02T14:24:27.676840+00:00,,148,19,
-Nike,Instagram,https://www.instagram.com/reel/Ddl5eH-u4le/,2026-09-22T14:00:04+0000,2026-12-02T14:24:27.676840+00:00,,73857,1184,
+entity_name,platform,post_url,published_at,collected_at,views,likes,comments,shares,entity_type,post_id,username,caption,caption_length,hashtags,hashtag_count,media_type,followers_count
+Singapore Airlines,Instagram,https://www.instagram.com/reel/DgEQdvflX8e/,2026-11-23T02:00:33+00:00,2026-12-03T09:22:14.776686+00:00,,2290,112,,Brand,18084883040414382,singaporeair,"A new gateway takes flight! ✈️ 
+
+Today, we celebrate our inaugural flight to Western Sydney International Airport (WSI), connecting Singapore and Sydney with a new daily service. 
+
+Discover more of Sydney, with more ways to get there on Singapore Airlines.",256,,0,VIDEO,1878229
+Singapore Airlines,Instagram,https://www.instagram.com/reel/DfcAaJQgtwu/,2026-11-08T00:00:03+00:00,2026-12-03T09:22:14.776686+00:00,,1649,79,,Brand,18147952090606839,singaporeair,"May the light of Deepavali brighten your days, bring warmth to your home, and fill your time with loved ones with joy. Wishing all who celebrate a Happy Deepavali.",163,,0,VIDEO,1878229
+Singapore Airlines,Instagram,https://www.instagram.com/reel/DfY3X2SiaRO/,2026-11-06T05:34:21+00:00,2026-12-03T09:22:14.776686+00:00,,10191,518,,Brand,18189569470418067,singaporeair,"When was the last time flying moved you?
+
+Travel through worlds inspired by the thoughtful design of our new cabins.
+
+Welcome to the new Singapore Airlines travel experience, made of every world you can dream of.",212,,0,VIDEO,1878229
+Singapore Airlines,Instagram,https://www.instagram.com/reel/DfPHDtZin28/,2026-11-02T10:38:38+00:00,2026-12-03T09:22:14.776686+00:00,,3675,139,,Brand,18139891354643484,singaporeair,"A new Singapore Airlines travel experience is coming.
+
+New worlds await on 6 November 2026. The countdown begins: singaporeair.com/new-travel-experience/",153,,0,VIDEO,1878229
+Singapore Airlines,Instagram,https://www.instagram.com/reel/DfOLx2nkYd9/,2026-11-02T02:01:03+00:00,2026-12-03T09:22:14.776686+00:00,,4254,155,,Brand,18118605986593456,singaporeair,"From the first sketch to the final detail, discover how the new Singapore Airlines travel experience comes together across every cabin class and every part of the journey.
+
+Unveiling on 6 November 2026.",202,,0,VIDEO,1878229
+Singapore Airlines,Instagram,https://www.instagram.com/reel/De_lFS2Dbv7/,2026-10-27T09:53:12+00:00,2026-12-03T09:22:14.776686+00:00,,1546,127,,Brand,18125615659881152,singaporeair,"Our inaugural flight to Madrid yesterday marks the beginning of more journeys filled with cultural discoveries, culinary delights, and the unmistakable charm of Spain.
+ 
+Make Madrid your next getaway with our five-times-weekly service via Barcelona.",249,,0,VIDEO,1878229
+Singapore Airlines,Instagram,https://www.instagram.com/reel/De8zvMlI71B/,2026-10-26T08:03:39+00:00,2026-12-03T09:22:14.776686+00:00,,814,59,,Brand,18096062453680220,singaporeair,"A little playful hide-and-seek, up in the skies! ☁️ ✈️ Tap and hold when you see the matching aircraft.",103,,0,VIDEO,1878229
+Singapore Airlines,Instagram,https://www.instagram.com/p/De0v1u3D_MY/,2026-10-23T08:00:00+00:00,2026-12-03T09:22:14.776686+00:00,,1053,61,,Brand,18136414141654679,singaporeair,"Sydney has more than one side to discover. 
+
+From iconic city landmarks to breathtaking landscapes, what would you explore first?  Tell us in the comments. 
+
+Ready to experience them for yourself? A new gateway to Sydney awaits, with daily direct flights from Singapore to Western Sydney International Airport (WSI) from 23 November 2026.",338,,0,CAROUSEL_ALBUM,1878229
+Singapore Airlines,Instagram,https://www.instagram.com/reel/DeydaAunI5N/,2026-10-22T07:35:57+00:00,2026-12-03T09:22:14.776686+00:00,,3173,50,,Brand,18113221385158262,singaporeair,"Immerse yourself in the new KrisWorld, with 4K high-resolution touchscreen displays, spatial audio, Bluetooth pairing for personal headphones, a redesigned user interface, and more than 2,500 entertainment options.
+ 
+Complemented by high-speed connectivity that allows you to stream, work, and stay connected throughout your journey.
+ 
+All part of the new Singapore Airlines travel experience, set to be unveiled this November. Stay tuned: tinyurl.com/SIAKrisWorld
+
+Credits:
+F1: The Movie - © 2026 Warner Bros. Entertainment Inc.
+The Super Mario Galaxy Movie - © 2026 Nintendo and Universal Studios. All Reserved.",613,,0,VIDEO,1878229
+Singapore Airlines,Instagram,https://www.instagram.com/reel/DewGL4hDe8i/,2026-10-21T12:30:02+00:00,2026-12-03T09:22:14.776686+00:00,,6570,177,,Brand,18439754293182023,singaporeair,"We are honoured to be named Best Airline in the World at the 2026 Business Traveller Best in the World Awards, and to be awarded the Best Asia-Pacific Airline for the 35th consecutive year. SIA also received the Best Business Class in the World and Best Cabin Crew in the World accolades.
+
+A heartfelt thank you to our customers for your continued trust and support. This recognition is a testament to the dedication and passion of our people, who strive to deliver excellence every day.
+
+We remain committed to continuously enhancing our products and services, while delivering a world-class travel experience for our customers.
+
+Thank you for being part of our journey.",671,,0,VIDEO,1878229
+Singapore Airlines,Instagram,https://www.instagram.com/reel/Des3gm9jOEg/,2026-10-20T08:00:03+00:00,2026-12-03T09:22:14.776686+00:00,,4227,92,,Brand,17994232098025740,singaporeair,"Your First Class experience begins on the ground with our First Class Concierge service. From seamless check-in and buggy transfers* to an enhanced lounge experience, enjoy Singapore Airlines’ world-class service at every stage of your journey. Read more: https://bit.ly/4egWvBa
+
+*Subject to availability",304,,0,VIDEO,1878229
+Singapore Airlines,Instagram,https://www.instagram.com/reel/Ded2ar8j_Cl/,2026-10-14T07:30:31+00:00,2026-12-03T09:22:14.776686+00:00,,4805,163,,Brand,18130941901737721,singaporeair,"Settle in with newly curated amenity kits across all cabin classes, alongside sleeper suits for Suites, First Class and, for the first time, Business Class customers. All designed to support your comfort, rest, and well-being throughout your journey.
+
+This is just a glimpse of the new Singapore Airlines travel experience, set to be unveiled this November. Stay tuned: tinyurl.com/SIAamenities",394,,0,VIDEO,1878229
+Singapore Airlines,Instagram,https://www.instagram.com/reel/Debk0TamxLZ/,2026-10-13T10:18:15+00:00,2026-12-03T09:22:14.776686+00:00,,1975,56,,Brand,18123023332712639,singaporeair,"Relive the action, buzz, and memorable moments from the FORMULA 1 SINGAPORE AIRLINES SINGAPORE GRAND PRIX 2026.
+
+Until next time.
+
+#SingaporeAirlines #F1SG #SingaporeGP",168,SingaporeAirlines|F1SG|SingaporeGP,3,VIDEO,1878229
+Singapore Airlines,Instagram,https://www.instagram.com/reel/DeVwXm7FHvG/,2026-10-11T04:03:37+00:00,2026-12-03T09:22:14.776686+00:00,,1577,56,,Brand,18126315704478064,singaporeair,"Some moments are over in a flash. 📸
+
+Here are a few of our favourites with our cabin crew bringing their signature smiles at the FORMULA 1 SINGAPORE AIRLINES SINGAPORE GRAND PRIX 2026.
+
+#SingaporeAirlines #F1SG #SingaporeGP",223,SingaporeAirlines|F1SG|SingaporeGP,3,VIDEO,1878229
+Singapore Airlines,Instagram,https://www.instagram.com/reel/DeTH82-GKTw/,2026-10-10T03:32:00+00:00,2026-12-03T09:22:14.776686+00:00,,895,34,,Brand,18162700318496623,singaporeair,"Race weekend can pass by in a blur. ⚡ 
+
+From fan experiences to the energy around the Circuit Park, here’s a glimpse of everything that’s flown by so far. 
+
+And we’re only getting started. 
+
+#SingaporeAirlines #F1SG  #SingaporeGP",229,SingaporeAirlines|F1SG|SingaporeGP,3,VIDEO,1878229
+Singapore Airlines,Instagram,https://www.instagram.com/reel/DePKMgkCDUe/,2026-10-09T00:00:03+00:00,2026-12-03T09:22:14.776686+00:00,,1258,38,,Brand,18106102232526061,singaporeair,"Are you ready for what’s coming? 
+
+Singapore is shifting into race mode for the FORMULA 1 SINGAPORE AIRLINES SINGAPORE GRAND PRIX 2026. 🏁 
+
+Keep your eyes on the city. Race weekend starts here. 
+
+#SingaporeAirlines #F1SG #SingaporeGP",233,SingaporeAirlines|F1SG|SingaporeGP,3,VIDEO,1878229
+Singapore Airlines,Instagram,https://www.instagram.com/reel/Dd-e6eyCEsk/,2026-10-02T04:00:03+00:00,2026-12-03T09:22:14.776686+00:00,,1941,88,,Brand,17973996747170719,singaporeair,"Race weekend is fast approaching. 🏁 
+
+Pack the essentials and get ready as we speed towards the FORMULA 1 SINGAPORE AIRLINES SINGAPORE GRAND PRIX 2026. 
+
+See you at the starting line. 
+
+#SingaporeAirlines #F1SG #SingaporeGP",223,SingaporeAirlines|F1SG|SingaporeGP,3,VIDEO,1878229
+Singapore Airlines,Instagram,https://www.instagram.com/reel/Dd2wLTvks2G/,2026-09-29T03:05:33+00:00,2026-12-03T09:22:14.776686+00:00,,4157,87,,Brand,18108303929141371,singaporeair,"More than 100 dishes will be introduced across all cabin classes under SIA Chefs’ Selection, a new in-flight menu category featuring comforting and familiar flavours, regional favourites, reimagined classics, and new culinary creations. 
+
+Bespoke Christofle serviceware and new wine and spirits options will complement the meals, alongside distinctive touches for selected dishes, making dining on board Singapore Airlines even more memorable. 
+
+The new Singapore Airlines travel experience will be unveiled this November. Stay tuned: tinyurl.com/SIAdining",556,,0,VIDEO,1878229
+Singapore Airlines,Instagram,https://www.instagram.com/p/DdsH1CvEpGE/,2026-09-25T00:00:03+00:00,2026-12-03T09:22:14.776686+00:00,,2194,41,,Brand,18335720767278593,singaporeair,"This Mid-Autumn Festival, may the moonlight guide you wherever you’re headed 🌕. Here’s to every journey ahead.​",111,,0,CAROUSEL_ALBUM,1878229
+Singapore Airlines,Instagram,https://www.instagram.com/p/DdiDwxWF9Uc/,2026-09-21T08:00:00+00:00,2026-12-03T09:22:14.776686+00:00,,3130,118,,Brand,18080024504379694,singaporeair,We've turned your favourite moments flying with us into a series of emojis. Think you can guess them? Share your answers in the comments section.,145,,0,CAROUSEL_ALBUM,1878229
+Singapore Airlines,Instagram,https://www.instagram.com/reel/DdbR1gAAl59/,2026-09-18T12:00:03+00:00,2026-12-03T09:22:14.776686+00:00,,11940,294,,Brand,18068567321583697,singaporeair,"We are honoured to be named the World’s Best Airline for the sixth time at the Skytrax World Airline Awards. Singapore Airlines also received awards for Best Airline in Asia, World’s Best Economy Class, and World’s Best Economy Class Onboard Catering.
+
+Our heartfelt thanks to our customers for their continued support and trust – we could not have achieved this without you. These awards are a testament to the dedication, passion, and professionalism of our people.
+
+Find out more at https://www.worldairlineawards.com",520,,0,VIDEO,1878229
+Singapore Airlines,Instagram,https://www.instagram.com/reel/Dda_9RQD_aQ/,2026-09-18T10:00:04+00:00,2026-12-03T09:22:14.776686+00:00,,3566,31,,Brand,18070028525573920,singaporeair,"As Star Alliance grows, discover more routes, increased frequencies, and effortless connectivity worldwide.",107,,0,VIDEO,1878229
+Singapore Airlines,Instagram,https://www.instagram.com/reel/Ddah0yizvx5/,2026-09-18T04:00:06+00:00,2026-12-03T09:22:14.776686+00:00,,1472,27,,Brand,17953810044258244,singaporeair,"It’s in the things most don’t notice where we see everything worth caring about. Watch how every detail is curated just for you in episodes of “0 to 30,000ft” at tinyurl.com/SIA0to30k​",184,,0,VIDEO,1878229
+Singapore Airlines,Instagram,https://www.instagram.com/reel/DdVziSnRggc/,2026-09-16T08:00:25+00:00,2026-12-03T09:22:14.776686+00:00,,986,37,,Brand,17895144108605805,singaporeair,"World Class isn’t a moment. It’s a thousand small decisions made with you in mind. Watch it all come together in episodes of “0 to 30,000ft” at tinyurl.com/SIA0to30k",165,,0,VIDEO,1878229
+Marina Bay Sands,Instagram,https://www.instagram.com/reel/DgRZAWeOTuE/,2026-11-28T11:00:02+00:00,2026-12-03T09:22:14.776686+00:00,,200,4,,Brand,18129222476292657,marinabaysands,"No ordinary feat.
+
+Behind the scenes at An Evening Beyond, where every little detail falls perfectly into place.
+
+#1000GesturesMBS",130,1000GesturesMBS,1,VIDEO,510527
+Marina Bay Sands,Instagram,https://www.instagram.com/p/DgNRUB_E1vp/,2026-11-26T14:00:43+00:00,2026-12-03T09:22:14.776686+00:00,,5220,272,,Brand,18124238672075226,marinabaysands,"An evening among friends.​
+​
+bright celebrates the festive season at An Evening Beyond, serenaded by sampha, benjaminkheng and imanfandi17.​",140,,0,CAROUSEL_ALBUM,510527
+Marina Bay Sands,Instagram,https://www.instagram.com/p/DgNM1XtiWX-/,2026-11-26T13:21:35+00:00,2026-12-03T09:22:14.776686+00:00,,36895,740,,Brand,18478328314185166,marinabaysands,"In festive spirits.​
+​
+beccca joins the celebration at An Evening Beyond, hosted by Marina Bay Sands and anchored by Sir David Beckham.​",136,,0,CAROUSEL_ALBUM,510527
+Marina Bay Sands,Instagram,https://www.instagram.com/p/DgM91DKE8V5/,2026-11-26T11:10:28+00:00,2026-12-03T09:22:14.776686+00:00,,9914,222,,Brand,18121353325798034,marinabaysands,"Back in good company.​
+​
+Sands Global Ambassador Sir David Beckham returns to Marina Bay Sands for An Evening Beyond. ​",119,,0,CAROUSEL_ALBUM,510527
+Marina Bay Sands,Instagram,https://www.instagram.com/reel/DgKzEvszh5w/,2026-11-25T14:59:02+00:00,2026-12-03T09:22:14.776686+00:00,,352,6,,Brand,18004791905816108,marinabaysands,"Cue the lights, cue the magic. An evening of wondrous surprises awaits.",71,,0,VIDEO,510527
+Marina Bay Sands,Instagram,https://www.instagram.com/p/DgBISUejGSO/,2026-11-22T09:00:00+00:00,2026-12-03T09:22:14.776686+00:00,,8470,41,,Brand,18405866197206516,marinabaysands,"Some nights are made to stand still. Others are best seen in motion. 
+
+antoine captures Singapore at full speed, tracing the energy of Formula 1 through motion, light and the unmistakable glow of the city after dark.",216,,0,CAROUSEL_ALBUM,510527
+Marina Bay Sands,Instagram,https://www.instagram.com/reel/Df9ZRdzHQVx/,2026-11-20T11:00:03+00:00,2026-12-03T09:22:14.776686+00:00,,468,9,,Brand,18649343161000779,marinabaysands,"Holiday magic, sculpted in gingerbread and dusted in gold.",58,,0,VIDEO,510527
+Marina Bay Sands,Instagram,https://www.instagram.com/reel/Df4NBWaiqZ1/,2026-11-18T11:00:02+00:00,2026-12-03T09:22:14.776686+00:00,,491,4,,Brand,17998411842020537,marinabaysands,All wrapped up in Christmas magic.,34,,0,VIDEO,510527
+Marina Bay Sands,Instagram,https://www.instagram.com/reel/DfzTouGDG9B/,2026-11-16T13:00:03+00:00,2026-12-03T09:22:14.776686+00:00,,748,12,,Brand,17885865096626988,marinabaysands,"Behind every unforgettable table is a world in motion. The precision of every movement, a spark, a finishing touch - all coming together in a seamless choreography of craft. 
+
+Discover a new wave of dining collaborations across Marina Bay. This is A Moment to Savour. 
+
+Reservations for the December experiences are now open at destinations.visa.com/singapore. 
+
+Bookings for the 2027 dining collaborations open from 14 December 2026, with priority access for UOB Visa Cardmembers and Visa Infinite cardholders. 
+
+#AMomentToSavour #MarinaBaySands #UOB #VisitSingapore #VisaDestinations",585,AMomentToSavour|MarinaBaySands|UOB|VisitSingapore|VisaDestinations,5,VIDEO,510527
+Marina Bay Sands,Instagram,https://www.instagram.com/p/DfwaL-RiWV3/,2026-11-15T09:00:17+00:00,2026-12-03T09:22:14.776686+00:00,,10906,47,,Brand,18344197042275274,marinabaysands,"When you’re used to capturing life in the fast lane, taking it slow feels so good.
+
+Usually found behind the lens, antoine spends much of his time capturing the world of Formula 1.",180,,0,CAROUSEL_ALBUM,510527
+Marina Bay Sands,Instagram,https://www.instagram.com/reel/DfrDVN1Ccc3/,2026-11-13T09:00:03+00:00,2026-12-03T09:22:14.776686+00:00,,111,5,,Brand,18075424895502856,marinabaysands,"Your to-do list can wait. A spa session designed to slow time and restore your inner balance. 
+
+#1000GesturesMBS",112,1000GesturesMBS,1,VIDEO,510527
+Marina Bay Sands,Instagram,https://www.instagram.com/reel/Dfl-j6mDORI/,2026-11-11T09:00:04+00:00,2026-12-03T09:22:14.776686+00:00,,1183,16,,Brand,18643955128062110,marinabaysands,"A little time to pause, a lot to look back on with zhouguanyu24.",64,,0,VIDEO,510527
+Marina Bay Sands,Instagram,https://www.instagram.com/reel/DflYpwriqbW/,2026-11-11T02:15:41+00:00,2026-12-03T09:22:14.776686+00:00,,240,4,,Brand,18349930930250965,marinabaysands,"Perspectives unfold and cultural voices converge as the art world gathers for Art Takes, debuting during Singapore Art Week from 21 to 31 January 2027. 
+
+A dynamic showcase of contemporary art from Southeast Asia and around the world awaits at art.sg. Explore new forms of expression at esdevlin's visionary solo exhibition and More than Human: Living With the Making World at artsciencemuseumsg. 
+
+ #SGArtWeek #SAW2027",419,SGArtWeek|SAW2027,2,VIDEO,510527
+Marina Bay Sands,Instagram,https://www.instagram.com/reel/DfWGFi_lanh/,2026-11-05T09:00:03+00:00,2026-12-03T09:22:14.776686+00:00,,345,6,,Brand,18434131915195146,marinabaysands,Getting lost in a world of possibility at artsciencemuseumsg.,61,,0,VIDEO,510527
+Marina Bay Sands,Instagram,https://www.instagram.com/reel/DfO77mBnOy_/,2026-11-02T09:01:25+00:00,2026-12-03T09:22:14.776686+00:00,,209,5,,Brand,18000012107824210,marinabaysands,"Let the day come to a close. Retreat into a world of your own. Your space has been gently set for rest.
+
+#1000GesturesMBS",121,1000GesturesMBS,1,VIDEO,510527
+Marina Bay Sands,Instagram,https://www.instagram.com/reel/De7E8cekQ3y/,2026-10-26T09:00:04+00:00,2026-12-03T09:22:14.776686+00:00,,2404,8,,Brand,17939323518391213,marinabaysands,"Meet the chefs from Wakuda, estiatorio Milos and Mott 32, and experience culinary mastery shaped by time and perfected by craft.",128,,0,VIDEO,510527
+Marina Bay Sands,Instagram,https://www.instagram.com/reel/DerIT30lDH0/,2026-10-19T12:00:03+00:00,2026-12-03T09:22:14.776686+00:00,,14380,67,,Brand,17971755912179553,marinabaysands,Some memories happen to fit in a shopping bag.,46,,0,VIDEO,510527
+Marina Bay Sands,Instagram,https://www.instagram.com/reel/DeovDJ2CgDA/,2026-10-18T12:58:00+00:00,2026-12-03T09:22:14.776686+00:00,,906,11,,Brand,18118116028971138,marinabaysands,Turns out alex_albon doesn't spend all day driving.,51,,0,VIDEO,510527
+Marina Bay Sands,Instagram,https://www.instagram.com/reel/Dejet5IJ-Lw/,2026-10-16T11:59:57+00:00,2026-12-03T09:22:14.776686+00:00,,135223,563,,Brand,18074530052781995,marinabaysands,"The anticipation. The arrival. The moments that followed. 
+ 
+A look back at Lewis Hamilton’s visit to Marina Bay Sands, from the Plus44 pop-up to the Singapore-exclusive launch of Almave. ",188,,0,VIDEO,510527
+Marina Bay Sands,Instagram,https://www.instagram.com/reel/DegdLbGFD1Y/,2026-10-15T12:00:02+00:00,2026-12-03T09:22:14.776686+00:00,,62197,149,,Brand,18188455885408052,marinabaysands,"Sometimes, the fastest way forward begins with slowing down. Follow Ollie Bearman as he embraces a different rhythm and makes time for what matters.",148,,0,VIDEO,510527
+Marina Bay Sands,Instagram,https://www.instagram.com/reel/DeeVWJ9JIEM/,2026-10-14T12:01:39+00:00,2026-12-03T09:22:14.776686+00:00,,6900,112,,Brand,17971600947174322,marinabaysands,"A sea of yellow. Songs that shaped a generation. Witness Spectra reimagined through BIGBANG’s most iconic anthems against the skyline.​
+
+Discover more in link in bio.",166,,0,VIDEO,510527
+Marina Bay Sands,Instagram,https://www.instagram.com/reel/DebZxZiOBkm/,2026-10-13T08:42:58+00:00,2026-12-03T09:22:14.776686+00:00,,28190,75,,Brand,18110753615615657,marinabaysands,"Beyond the circuit, a shared ambition. 
+
+Relive the moments Marina Bay Sands shared with Scuderia Ferrari HP.",109,,0,VIDEO,510527
+Singapore Grand Prix,Instagram,https://www.instagram.com/p/DgXiMyhkgjY/,2026-11-30T13:40:41+00:00,2026-12-03T09:22:14.776686+00:00,,52233,32,,Event,18051688553826481,f1nightrace,"Marina Bay Street Circuit 🤝 Los Santos
+
+CJ knows a good lineup when he sees one.
+
+Fast cars, great views and fantastic entertainment. Swipe to see which three of our past headliners are on the GTA 6 soundtrack 👀
+
+#SingaporeGP #GTA6",231,SingaporeGP|GTA6,2,CAROUSEL_ALBUM,266836
+Singapore Grand Prix,Instagram,https://www.instagram.com/p/DgWzQQUnBTk/,2026-11-30T06:50:36+00:00,2026-12-03T09:22:14.776686+00:00,,211,0,,Event,17944584525387399,f1nightrace,"WIN NO. 10 OF 2026 FOR ANTONELLI IN QATAR 🏆🇶🇦
+
+Antonelli won the #QatarGP by 31.4s, taking over from pole-sitter Russell, who took P2 for a Mercedes 1-2. Piastri completed the podium after a strong start on the opening lap, keeping his 100% podium record in Qatar.
+
+Behind, Verstappen's P4 was enough to secure his sixth-straight top-two finish in the drivers' championship, while the Ferrari pair managed to seal second in the constructors' championship despite a tricky race.
+
+Now, all eyes on the season finale at the #AbuDhabiGP this weekend 👀🙌🏻",549,QatarGP|AbuDhabiGP,2,IMAGE,266836
+Singapore Grand Prix,Instagram,https://www.instagram.com/p/DgCR51ESycp/,2026-11-22T07:35:05+00:00,2026-12-03T09:22:14.776686+00:00,,385,0,,Event,18061765748798782,f1nightrace,"VERSTAPPEN WINS BIG IN LAS VEGAS 🎰🏆
+
+Verstappen won the #LasVegasGP from pole for his third victory on the Strip, edging Norris by just 0.639s. Strong slipstreams created constant “yo-yo” battles at the front, with the lead changing 35 times in 50 laps.
+
+Norris and Piastri took a McLaren double podium when the Mercedes pair dropped back in the closing laps, with Russell falling to P9 after a lock-up and Antonelli ending P4 after an issue.
+
+What a race! Next stop, Qatar 🇶🇦",476,LasVegasGP,1,IMAGE,266836
+Singapore Grand Prix,Instagram,https://www.instagram.com/reel/DfzFao9jzA7/,2026-11-16T10:02:28+00:00,2026-12-03T09:22:14.776686+00:00,,587,5,,Event,18002440902034445,f1nightrace,"There's just something special about a night race 🌃✨
+
+This is the home of F1 night racing 🌙
+
+#SingaporeGP",105,SingaporeGP,1,VIDEO,266836
+Singapore Grand Prix,Instagram,https://www.instagram.com/p/DfquRTTl_wf/,2026-11-13T04:00:29+00:00,2026-12-03T09:22:14.776686+00:00,,3669,23,,Event,18119115709824880,f1nightrace,"Happy birthday, Lando!
+
+The 2025 World Champ has plenty to celebrate after taking the top step in Brazil for his third win of the season 🎉🏆",139,,0,IMAGE,266836
+Singapore Grand Prix,Instagram,https://www.instagram.com/reel/DflbJSHSiUb/,2026-11-11T02:38:34+00:00,2026-12-03T09:22:14.776686+00:00,,3495,32,,Event,18104446316158994,f1nightrace,"Your 2027 #SingaporeGP weekend awaits 🏎️💨
+
+Three nights under the lights, with six new combination packages that lets you catch the action from different vantage points. See you at the Marina Bay Street Circuit from 8 to 10 October.
+
+🎟️ Tickets are now on sale! Three-day categories start from S$598 – get yours at singaporegp.sg",329,SingaporeGP,1,VIDEO,266836
+Singapore Grand Prix,Instagram,https://www.instagram.com/p/Dfg18jLyEc8/,2026-11-09T07:55:14+00:00,2026-12-03T09:22:14.776686+00:00,,355,2,,Event,18083604206347465,f1nightrace,"NORRIS WINS IN SAO PAULO FOR PODIUM NO. 50 🇧🇷
+
+Norris won the #BrazilGP from pole for his third win of the season, surviving a wet-dry-wet race to beat Verstappen by 14.6s.
+
+Verstappen added another Interlagos recovery drive, charging from P21 all the way to P2, while Hadjar’s P3 made it a Red Bull double podium. Behind them, Russell and Antonelli finished P4 and P5 to hand Mercedes the constructors’ crown 🏆
+
+Next stop: Las Vegas 🎰",435,BrazilGP,1,IMAGE,266836
+Singapore Grand Prix,Instagram,https://www.instagram.com/p/Dffa-ifvQUy/,2026-11-08T18:40:11+00:00,2026-12-03T09:22:14.776686+00:00,,8616,13,,Event,17900194017405678,f1nightrace,"THE SILVER ARROWS ARE BACK AT THE TOP 🏆
+
+Congratulations mercedesamgf1, from the factory floor to the finish line, this 9th Constructors’ Championship belongs to every person on the team!",187,,0,IMAGE,266836
+Singapore Grand Prix,Instagram,https://www.instagram.com/reel/Dfd2XK0sXtD/,2026-11-08T04:00:06+00:00,2026-12-03T09:22:14.776686+00:00,,366,1,,Event,18106964584994752,f1nightrace,"Happy Deepavali 🪔
+
+Wishing everyone celebrating the festival of light – happiness, joy and time well spent with the people you love ✨",133,,0,VIDEO,266836
+Singapore Grand Prix,Instagram,https://www.instagram.com/p/DfWO-zCkvqa/,2026-11-05T05:02:07+00:00,2026-12-03T09:22:14.776686+00:00,,8187,24,,Event,17907318321666756,f1nightrace,"Moving postcards from a weekend we’re not ready to let go of 💌
+
+#SingaporeGP",76,SingaporeGP,1,CAROUSEL_ALBUM,266836
+Singapore Grand Prix,Instagram,https://www.instagram.com/p/DfOb_HUSwVX/,2026-11-02T04:22:26+00:00,2026-12-03T09:22:14.776686+00:00,,634,2,,Event,18112530815580163,f1nightrace,"VERSTAPPEN SCORES A RECORD 6TH WIN AT THE #MEXICOGP 🏆🇲🇽
+
+Verstappen won the #MexicoGP from fifth on the grid for his third win of the season and the most of any driver in Mexico. A lap 1 fight between the Ferraris handed him the lead, which he held through a red flag and a late Safety Car.
+
+Polesitter Hamilton recovered from his lap 1 battle with his teammate to finish P2, just 0.799s short of the win. Meanwhile, Antonelli passed Leclerc at the restart to take P3, sealing the title as the youngest World Champion in #F1 history.
+
+The drivers’ title is sorted, but the constructors’ battle rolls on at the #BrazilGP this weekend 🇧🇷",635,MEXICOGP|MexicoGP|F1|BrazilGP,4,IMAGE,266836
+Singapore Grand Prix,Instagram,https://www.instagram.com/p/DfNzTnNki1l/,2026-11-01T22:26:22+00:00,2026-12-03T09:22:14.776686+00:00,,2662,4,,Event,18637336570054255,f1nightrace,"The 2026 #F1 World Champion at the #SingaporeGP 👑
+
+Third at Marina Bay, and 102 points clear at the top. Weeks later, the championship is his 🏆",143,F1|SingaporeGP,2,CAROUSEL_ALBUM,266836
+Singapore Grand Prix,Instagram,https://www.instagram.com/p/DfNy3R5Stai/,2026-11-01T22:24:42+00:00,2026-12-03T09:22:14.776686+00:00,,16270,14,,Event,18127066072924670,f1nightrace,"KIMI ANTONELLI IS THE 2026 #F1 WORLD CHAMPION 🏆
+
+At just 20 years old, he rewrites the record books as the youngest World Champion ever!
+
+Congratulations to Kimi.Antonelli and to MercedesAMGF1 on an extraordinary season 👏🏻",222,F1,1,IMAGE,266836
+Singapore Grand Prix,Instagram,https://www.instagram.com/reel/DfJP-LOMdnw/,2026-10-31T04:00:05+00:00,2026-12-03T09:22:14.776686+00:00,,1428,15,,Event,17914893201556200,f1nightrace,"Happy halloween! 🎃
+
+Here’s a quick look at our fans’ outfits at Marina Bay for some inspiration 🤩
+
+#SingaporeGP",111,SingaporeGP,1,VIDEO,266836
+Singapore Grand Prix,Instagram,https://www.instagram.com/reel/DfGqks6jHon/,2026-10-30T04:02:29+00:00,2026-12-03T09:22:14.776686+00:00,,113,0,,Event,18114258239585514,f1nightrace,"Enjoy bigger savings on #SingaporeGP merchandise! 🛍️🙌🏻
+
+Treat yourself to any 3 items and get 50%* off the lowest-priced one.
+
+Shop now 👉🏻 https://shop.singaporegp.sg/
+
+*Terms and conditions apply.",197,SingaporeGP,1,VIDEO,266836
+Singapore Grand Prix,Instagram,https://www.instagram.com/p/DfECd4CyF-y/,2026-10-29T03:27:02+00:00,2026-12-03T09:22:14.776686+00:00,,1131,10,,Event,18147137644602492,f1nightrace,"Happy 28th birthday to Lance_Stroll 🥳
+
+Wishing the AstonMartinF1 driver a day full of celebration!",98,,0,IMAGE,266836
+Singapore Grand Prix,Instagram,https://www.instagram.com/p/De8aRb_ABr6/,2026-10-26T04:20:32+00:00,2026-12-03T09:22:14.776686+00:00,,901,3,,Event,18129461473889791,f1nightrace,"ANTONELLI WINS AUSTIN, TITLE WITHIN REACH 👑🇺🇸
+
+Antonelli won the #USGP from pole for his ninth victory of the season. A strong opening lap put him in control, and a one-stop strategy while most of the field stopped twice sealed it. He crossed the line 13.078s clear of Leclerc, even after a late VSC for Bottas’s retirement.
+
+This win puts him within touching distance of the championship. With Russell in P8 and Hamilton in P4, Antonelli is just 2 points away from becoming #F1’s youngest-ever World Champion.
+
+Can Antonelli make history at the #MexicoGP this weekend? 🇲🇽",572,USGP|F1|MexicoGP,3,IMAGE,266836
+Singapore Grand Prix,Instagram,https://www.instagram.com/p/De1W7BOkrnH/,2026-10-23T10:36:34+00:00,2026-12-03T09:22:14.776686+00:00,,1780,5,,Event,18174012865413850,f1nightrace,"It’s race weekend!
+
+Last time out, we were under the lights at Marina Bay. Here’s a throwback to the #SingaporeGP 📸",115,SingaporeGP,1,CAROUSEL_ALBUM,266836
+Singapore Grand Prix,Instagram,https://www.instagram.com/reel/DeqJaTcS7h_/,2026-10-19T02:08:37+00:00,2026-12-03T09:22:14.776686+00:00,,2861,30,,Event,18140291098616474,f1nightrace,"World-class entertainment, non-stop racing action and the original night race – there’s nothing quite like the #SingaporeGP.
+
+Early Bird tickets for the 2027 #SingaporeGP are now up for grabs, from S$568 with up to 15% savings! Offer ends 10 Nov 2026*, so don’t miss out 😉
+
+🎟️ Secure yours now via the link in bio
+
+*Subject to availability",339,SingaporeGP|SingaporeGP,2,VIDEO,266836
+Singapore Grand Prix,Instagram,https://www.instagram.com/reel/Deos2UwymZ4/,2026-10-18T12:38:42+00:00,2026-12-03T09:22:14.776686+00:00,,1890,14,,Event,18211826125363474,f1nightrace,The 2026 #SingaporeGP podium 🏆✨,31,SingaporeGP,1,VIDEO,266836
+Singapore Grand Prix,Instagram,https://www.instagram.com/p/Deit-P0ydBd/,2026-10-16T04:54:07+00:00,2026-12-03T09:22:14.776686+00:00,,6555,40,,Event,18437021341177322,f1nightrace,"Happy 29th birthday to Charles_Leclerc 🎉🇲🇨 
+
+Fresh off a double podium at the Marina Bay Street Circuit last weekend, the ScuderiaFerrari driver has plenty to celebrate 🏆 ",171,,0,IMAGE,266836
+Singapore Grand Prix,Instagram,https://www.instagram.com/p/DeeHnePksCW/,2026-10-14T10:00:17+00:00,2026-12-03T09:22:14.776686+00:00,,2444,10,,Event,18467007634185461,f1nightrace,"All in one #SingaporeGP weekend 🏆
+
+🇸🇬 First Singapore win, 10 years in the making
+⚡ First-ever Sprint winner in Singapore
+🥇 Converted both poles into wins
+🔥 First driver to win both races in a Sprint weekend this season
+🔁 Back-to-back wins
+🌍 A winner at 23 of the 24 circuits on the 2026 calendar
+
+What a way for MaxVerstappen1 to celebrate his 250th race with RedBullRacing 🙌🏻",377,SingaporeGP,1,CAROUSEL_ALBUM,266836
+Singapore Grand Prix,Instagram,https://www.instagram.com/p/DedwM4Yybub/,2026-10-14T06:36:43+00:00,2026-12-03T09:22:14.776686+00:00,,889,5,,Event,18104410184380651,f1nightrace,"Parabéns, GabrielBortoleto_! 🎉🇧🇷
+
+Wishing the AudiF1 driver a very happy 22nd birthday! See you back at the Marina Bay Street Circuit next year 🏁",145,,0,IMAGE,266836
+Singapore Grand Prix,Instagram,https://www.instagram.com/p/DebwrOYFxyv/,2026-10-13T12:01:28+00:00,2026-12-03T09:22:14.776686+00:00,,3021,6,,Event,18088792955254782,f1nightrace,"This shot 😮‍💨
+
+#SingaporeGP",27,SingaporeGP,1,IMAGE,266836
