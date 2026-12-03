@@ -1,10 +1,101 @@
-entity_name,platform,post_url,published_at,collected_at,views,likes,comments,shares
-Singapore Airlines,YouTube,https://www.youtube.com/watch?v=o6mhXMfKvko,2026-10-22T07:04:29Z,2026-11-05T09:22:18.701719+00:00,8439886,570,49,
-Singapore Airlines,YouTube,https://www.youtube.com/watch?v=k4TApYF2Quc,2026-11-02T02:00:12Z,2026-11-05T09:22:18.701719+00:00,30735,342,32,
-Marina Bay Sands,YouTube,https://www.youtube.com/watch?v=aCOVYoRtG3g,2026-10-27T01:54:37Z,2026-11-05T09:22:18.701719+00:00,109,8,0,
-Singapore Airlines,YouTube,https://www.youtube.com/watch?v=o6mhXMfKvko,2026-10-22T07:04:29Z,2026-11-05T11:32:15.752162+00:00,8439914,570,49,
-Singapore Airlines,YouTube,https://www.youtube.com/watch?v=k4TApYF2Quc,2026-11-02T02:00:12Z,2026-11-05T11:32:15.752162+00:00,30882,342,32,
-Marina Bay Sands,YouTube,https://www.youtube.com/watch?v=aCOVYoRtG3g,2026-10-27T01:54:37Z,2026-11-05T11:32:15.752162+00:00,109,8,0,
-Singapore Airlines,YouTube,https://www.youtube.com/watch?v=o6mhXMfKvko,2026-10-22T07:04:29Z,2026-11-05T11:36:24.138342+00:00,8439915,570,49,
-Singapore Airlines,YouTube,https://www.youtube.com/watch?v=k4TApYF2Quc,2026-11-02T02:00:12Z,2026-11-05T11:36:24.138342+00:00,30887,342,32,
-Marina Bay Sands,YouTube,https://www.youtube.com/watch?v=aCOVYoRtG3g,2026-10-27T01:54:37Z,2026-11-05T11:36:24.138342+00:00,109,8,0,
+entity_name,platform,post_url,published_at,collected_at,views,likes,comments,shares,entity_type,post_id,username,caption,caption_length,hashtags,hashtag_count,media_type,followers_count,title
+Singapore Airlines,YouTube,https://www.youtube.com/watch?v=WbBzkzmUYRk,2026-11-06T05:32:20+00:00,2026-12-03T14:25:04.922167+00:00,69786484,667,61,,Brand,WbBzkzmUYRk,@singaporeair,"When was the last time flying moved you?
+
+Travel through worlds inspired by the thoughtful design of our new cabins.
+
+Welcome to the new Singapore Airlines travel experience, made of every world you can dream of.",212,,0,VIDEO,137000,Made of Every World You Can Dream Of​
+Singapore Airlines,YouTube,https://www.youtube.com/watch?v=mOiMLmSm5WI,2026-11-05T08:00:10+00:00,2026-12-03T14:25:04.922167+00:00,1570,36,5,,Brand,mOiMLmSm5WI,@singaporeair,"Swing into action with Tom Holland in ""Spider-Man: Brand New Day"", join He-Man for more thrilling battles in ""Masters of the Universe”, and go on more wacky adventures with the lovable minions in ""Minions & Monsters"".
+
+Observe big cats up close in BBC miniseries ""Tiger Island"", watch a former biker gang leader inspire his delinquent students in ""GTO: Great Teacher Onizuka (2026)"", and swoon over the drama of teen romance in “Must Date The Playboy”.
+
+Enjoy all these and more on KrisWorld, your theatre in the sky.
+
+Explore our latest in-flight entertainment on KrisWorld.com.",579,,0,VIDEO,137000,Buckle up for the latest blockbusters and epic new releases on KrisWorld this November.
+Singapore Airlines,YouTube,https://www.youtube.com/watch?v=OOpacWQIgho,2026-11-02T10:38:48+00:00,2026-12-03T14:25:04.922167+00:00,3643018,232,17,,Brand,OOpacWQIgho,@singaporeair,"A new Singapore Airlines travel experience is coming.​
+
+New worlds await on 6 November 2026. The countdown begins: https://singaporeair.com/new-travel-experience/",162,,0,VIDEO,137000,New Worlds Await​
+Singapore Airlines,YouTube,https://www.youtube.com/watch?v=k4TApYF2Quc,2026-11-02T02:00:12+00:00,2026-12-03T14:25:04.922167+00:00,40996,371,35,,Brand,k4TApYF2Quc,@singaporeair,"From the first sketch to the final detail, discover how the new Singapore Airlines travel experience comes together across every cabin class and every part of the journey.
+
+Unveiling on 6 November 2026.",202,,0,VIDEO,137000,The New Singapore Airlines Travel Experience: A New World Awaits
+Singapore Airlines,YouTube,https://www.youtube.com/watch?v=o6mhXMfKvko,2026-10-22T07:04:29+00:00,2026-12-03T14:25:04.922167+00:00,8444757,581,54,,Brand,o6mhXMfKvko,@singaporeair,"Immerse yourself in the new KrisWorld, with 4K high-resolution touchscreen displays, spatial audio, Bluetooth pairing for personal headphones, a redesigned user interface, and more than 2,500 entertainment options.
+ 
+Complemented by high-speed connectivity that allows you to stream, work, and stay connected throughout your journey.
+ 
+All part of the new Singapore Airlines travel experience, set to be unveiled this November. Stay tuned: https://tinyurl.com/SIAKrisWorld
+
+Credits:
+F1: The Movie - © 2026 Warner Bros. Entertainment Inc.
+The Super Mario Galaxy Movie - © 2026 Nintendo and Universal Studios. All Reserved.",621,,0,VIDEO,137000,The New Singapore Airlines Travel Experience: A New Escape Awaits
+Singapore Airlines,YouTube,https://www.youtube.com/watch?v=h0gdThpDb5Y,2026-10-20T08:00:53+00:00,2026-12-03T14:25:04.922167+00:00,15819,218,32,,Brand,h0gdThpDb5Y,@singaporeair,,0,,0,VIDEO,137000,Your Singapore Airlines First Class Journey
+Singapore Airlines,YouTube,https://www.youtube.com/watch?v=tZJFls4eORE,2026-10-14T07:31:23+00:00,2026-12-03T14:25:04.922167+00:00,9574651,416,51,,Brand,tZJFls4eORE,@singaporeair,"Settle in with newly curated amenity kits across all cabin classes, alongside sleeper suits for Suites, First Class and, for the first time, Business Class customers. All designed to support your comfort, rest, and well-being throughout your journey.
+ 
+This is just a glimpse of the new Singapore Airlines travel experience, set to be unveiled this November. Stay tuned: https://tinyurl.com/SIAamenities",403,,0,VIDEO,137000,The New Singapore Airlines Travel Experience: A New Comfort Awaits
+Singapore Airlines,YouTube,https://www.youtube.com/watch?v=E_NygjV1y7I,2026-10-02T08:00:17+00:00,2026-12-03T14:25:04.922167+00:00,2247,35,7,,Brand,E_NygjV1y7I,@singaporeair,"Uncover out-of-this-world secrets in sci-fi thriller ""Disclosure Day"", and travel across the galaxy in ""Supergirl"". Enjoy new Disney releases like the live-action ""Moana (2026)"", starring Dwayne Johnson and Catherine Laga’aia, and ""Toy Story 5"", featuring more epic adventures with Woody and friends.
+ 
+Binge award-winning hit TV shows like ""Widow’s Bay"", where a skeptical mayor discovers that some legends are best left buried, watch K-drama cast reunion show ""Guardian: The Lonely and Great God 10th Anniversary"", and see two unlikely souls test fate and overcome the trials of their destiny in C-drama ""Fate Chooses You"".
+ 
+Get ready for the FORMULA 1 SINGAPORE AIRLINES SINGAPORE GRAND PRIX 2026 with our collection of F1 TV shows. Learn about F1 drivers and their career highlights in ""Inside Story"" and get a glimpse behind the scenes of life as an F1 driver in ""Lap of Luxury"". Catch all the action of this year’s race live on Sport 24 via KrisWorld.
+ 
+Explore our latest in-flight entertainment on KrisWorld.com.",1021,,0,VIDEO,137000,"This October, enjoy back-to-back cinematic hits and shows on KrisWorld"
+Singapore Airlines,YouTube,https://www.youtube.com/watch?v=A6DqS4aqRa8,2026-09-29T03:03:17+00:00,2026-12-03T14:25:04.922167+00:00,9450413,239,17,,Brand,A6DqS4aqRa8,@singaporeair,"More than 100 dishes will be introduced across all cabin classes under SIA Chefs’ Selection, a new in-flight menu category featuring comforting and familiar flavours, regional favourites, reimagined classics, and new culinary creations. Bespoke Christofle serviceware and new wine and spirits options will complement the meals, alongside distinctive touches for selected dishes, making dining on board Singapore Airlines even more memorable.
+
+The new Singapore Airlines travel experience will be unveiled this November. Stay tuned: https://tinyurl.com/SIAdining",561,,0,VIDEO,137000,The New Singapore Airlines Travel Experience: A New Flavour Awaits
+Singapore Airlines,YouTube,https://www.youtube.com/watch?v=cH4vRL3ke9E,2026-09-18T10:00:09+00:00,2026-12-03T14:25:04.922167+00:00,4156,71,6,,Brand,cH4vRL3ke9E,@singaporeair,,0,,0,VIDEO,137000,"As Star Alliance grows, discover more routes and effortless connectivity worldwide"
+Singapore Airlines,YouTube,https://www.youtube.com/watch?v=JqK_58A4qcg,2026-09-04T08:00:14+00:00,2026-12-03T14:25:04.922167+00:00,2106,45,3,,Brand,JqK_58A4qcg,@singaporeair,"Experience the thrill of a high-stake galactic mission with Pedro Pascal in ""The Mandalorian and Grogu"". Witness the spectacular martial arts in the world-bending fantasy ""Mortal Kombat II"", and get lost in the frightening alternate dimension of ""Backrooms"".
+ 
+Learn about the epic saga of House Targaryen in all three seasons of the “Game of Thrones” prequel ""House of the Dragon"". Go on safari with lions and leopards in the BBC documentary series ""Big Cats 24/7” and don’t miss “Dutton Ranch”, a gripping family rivalry saga set on a Texan ranch.
+ 
+Enjoy all these and more on KrisWorld, your theatre in the sky.
+ 
+Explore our latest in-flight entertainment on KrisWorld.com",677,,0,VIDEO,137000,Brace yourself for action-packed thrillers and captivating new releases this September on KrisWorld
+Marina Bay Sands,YouTube,https://www.youtube.com/watch?v=SP_RT1GiwrU,2026-11-16T13:00:28+00:00,2026-12-03T14:25:04.922167+00:00,319,19,0,,Brand,SP_RT1GiwrU,@themarinabaysands,"Behind every unforgettable table is a world in motion. The precision of every movement, a spark, a finishing touch - all coming together in a seamless choreography of craft.​
+
+Discover a new wave of dining collaborations across Marina Bay. This is A Moment to Savour.​
+
+Reservations for the December experiences are now open at destinations.visa.com/singapore.​
+
+Bookings for the 2027 dining collaborations open from 14 December 2026, with priority access for UOB Visa Cardmembers and Visa Infinite cardholders.​
+
+#AMomentToSavour #MarinaBaySands #UOB #VisitSingapore #VisaDestinations​",586,AMomentToSavour|MarinaBaySands|UOB|VisitSingapore|VisaDestinations,5,VIDEO,13300,A Moment to Savour
+Marina Bay Sands,YouTube,https://www.youtube.com/watch?v=aCOVYoRtG3g,2026-10-27T01:54:37+00:00,2026-12-03T14:25:04.922167+00:00,193,9,0,,Brand,aCOVYoRtG3g,@themarinabaysands,"In a world of instant gratification, the finest culinary expressions are those that remain steadfast in their devotion to time. 
+
+Time spent perfecting a knife stroke, refining a recipe, preserving a tradition or waiting for nature to reveal its bounty. 
+
+Discover the story of patience and precision behind every plate served at Mott 32, Wakuda and estiatorio Milos.​
+
+​Discover more at mbssg.com/craftedbytime-yt​",415,,0,VIDEO,13300,​Crafted by Time​
+Marina Bay Sands,YouTube,https://www.youtube.com/watch?v=pIJDpJKAF4g,2026-09-02T09:00:03+00:00,2026-12-03T14:25:04.922167+00:00,1798,90,0,,Brand,pIJDpJKAF4g,@themarinabaysands,,0,,0,VIDEO,13300,The Suite Life with Phuwin Tangsakyuen - Advice for Dream Chasers
+Singapore Grand Prix,YouTube,https://www.youtube.com/watch?v=vPZjfJqlmNA,2026-10-23T04:06:31+00:00,2026-12-03T14:25:04.922167+00:00,9,1,0,,Event,vPZjfJqlmNA,@singaporegrandprix,"In the final episode of OFF-TRACK, discover where the #SingaporeGP takes you after the racing ends. Catch the biggest acts at the Padang, keep the night going at Clarke Quay and the city’s cocktail bars, or recharge with a late-night stop in Chinatown.
+
+The best way to conclude an unforgettable race weekend 🏎️🌃",312,SingaporeGP,1,VIDEO,2290,OFF-TRACK: AFTER THE LIGHTS OUT
+Singapore Grand Prix,YouTube,https://www.youtube.com/watch?v=NJXj38c7LY4,2026-10-23T04:01:17+00:00,2026-12-03T14:25:04.922167+00:00,14,1,0,,Event,NJXj38c7LY4,@singaporegrandprix,"From local favourites in Kampong Glam and Little India to late-night bites at Newton Food Centre and Lau Pa Sat, discover where to eat before and after the racing action!",170,,0,VIDEO,2290,OFF-TRACK: RACE FUEL
+Singapore Grand Prix,YouTube,https://www.youtube.com/watch?v=IO9WaNloGuw,2026-09-30T04:10:13+00:00,2026-12-03T14:25:04.922167+00:00,49,2,0,,Event,IO9WaNloGuw,@singaporegrandprix,"Not your typical race destination 🏎️
+
+In Episode 2 of OFF-TRACK, we explore the city’s historic heart, where a modern street circuit weaves between heritage landmarks and the city’s iconic skyline.
+
+There’s more to discover during the #SingaporeGP race weekend ✨",262,SingaporeGP,1,VIDEO,2290,OFF-TRACK: HERITAGE AT 300KPH
+Singapore Grand Prix,YouTube,https://www.youtube.com/watch?v=RTku78O04Ds,2026-09-16T04:00:24+00:00,2026-12-03T14:25:04.922167+00:00,50,2,0,,Event,RTku78O04Ds,@singaporegrandprix,"Race weekend isn’t just about what happens on track. Introducing OFF-TRACK: our four-part series uncovering the best ways to experience the city during the #SingaporeGP.
+
+Start your day with a local breakfast, take in unbeatable views of the circuit from Marina Barrage, and explore the Garden City before heading trackside by 2pm 🌴🏎️
+
+There’s plenty to discover before the lights go out.",388,SingaporeGP,1,VIDEO,2290,OFF-TRACK: BEFORE THE GATES
+Singapore Grand Prix,YouTube,https://www.youtube.com/watch?v=akdK95BEYTA,2026-09-09T03:30:35+00:00,2026-12-03T14:25:04.922167+00:00,1652,52,2,,Event,akdK95BEYTA,@singaporegrandprix,"The breakout global act has been making waves with their bold, boundary-pushing sound – from 'COLOR OUTSIDE THE LINES' to 'GREENGREEN' landing at No. 3 on the Billboard 200, get ready to kick off Day 1 on a high 🙌🏼
+
+📆 Friday, 9 Oct
+📍 Zone 4 Padang Stage
+🎟️ Tickets start from S$198 at singaporegp.sg
+
+#cortis #singaporegp",321,SingaporeGP|cortis|singaporegp,3,VIDEO,2290,CORTIS is painting #SingaporeGP REDRED this October‼️
+Singapore Grand Prix,YouTube,https://www.youtube.com/watch?v=lAiwy5b9CW0,2026-09-09T03:25:53+00:00,2026-12-03T14:25:04.922167+00:00,1054,20,1,,Event,lAiwy5b9CW0,@singaporegrandprix,"Nico answered that unusually quick 🤣
+
+Let’s play Don’t Say It: #SingaporeGP Edition 🤫 with some of the drivers on the grid!
+
+Which duo did the best?
+
+Experience the 2026 #SingaporeGP: https://singaporegp.sg/en/
+
+Follow us: 
+https://www.instagram.com/f1nightrace/
+https://www.facebook.com/F1NightRace
+https://x.com/F1NightRace
+https://www.tiktok.com/@f1nightrace",361,SingaporeGP|SingaporeGP|SingaporeGP,3,VIDEO,2290,Don't Say It: #SingaporeGP Edition!
